@@ -19,7 +19,7 @@ Profile Website — A web development project built using HTML, CSS and PHP.
 ### Contact details
 LinkedIn - https://www.linkedin.com/in/cassandra-chew-18a297388/
 
-Email - cchew0061@gnail.com
+Email - cchew0061@gmail.com
 
 <!--
 **cchew0061-svg/cchew0061-svg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
